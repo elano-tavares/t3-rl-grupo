@@ -20,8 +20,13 @@
 # value iteration.
 
 def question2():
+    # Mantive o desconto padrao e mexi so no ruido. Com 0.2 de ruido,
+    # cada passo na ponte tem chance de jogar o agente num -100, entao
+    # a politica otima prefere a saida +1. Zerando o ruido o agente
+    # anda exatamente para onde quer, a travessia vira segura e o +10
+    # (mesmo descontado por 0.9^5) passa a valer mais que o +1.
     answerDiscount = 0.9
-    answerNoise = 0.2
+    answerNoise = 0.0
     return answerDiscount, answerNoise
 
 if __name__ == '__main__':
